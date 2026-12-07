@@ -37,12 +37,23 @@
 .plan-sheet:not(.annual-sheet){width:max-content;min-width:100%;table-layout:auto}
 .plan-sheet:not(.annual-sheet) th.memo,.plan-sheet:not(.annual-sheet) td.memo{width:max-content;min-width:max-content;max-width:none;overflow:visible;white-space:nowrap;text-overflow:clip}
 .plan-sheet:not(.annual-sheet) .sheet-note,.plan-sheet:not(.annual-sheet) .sheet-schedule{max-width:none;overflow:visible;white-space:nowrap;text-overflow:clip}
-/* Keep every plan, actual, and difference number column consistently compact. */
-.plan-sheet:not(.annual-sheet) col.date-col,.plan-sheet:not(.annual-sheet) col.weekday-col{width:38px}
-.plan-sheet:not(.annual-sheet) col.metric-col{width:54px}
-.plan-sheet:not(.annual-sheet) col.memo-col{width:max-content}
-.plan-sheet:not(.annual-sheet) thead tr:nth-child(2) th:nth-child(-n+6),.plan-sheet:not(.annual-sheet) thead tr:nth-child(2) th:nth-child(n+8),.plan-sheet:not(.annual-sheet) tbody tr>:nth-child(n+3):nth-child(-n+8),.plan-sheet:not(.annual-sheet) tbody tr>:nth-child(n+10),.plan-sheet:not(.annual-sheet) tfoot tr>:nth-child(n+3):nth-child(-n+8),.plan-sheet:not(.annual-sheet) tfoot tr>:nth-child(n+10){width:54px;min-width:54px;max-width:54px}
-@media(max-width:600px){.plan-sheet:not(.annual-sheet) col.date-col,.plan-sheet:not(.annual-sheet) col.weekday-col{width:22px}}
+/* Compact calendar spreadsheet columns, especially on narrow phone screens. */
+.plan-sheet:not(.annual-sheet) col.date-col,.plan-sheet:not(.annual-sheet) col.weekday-col{width:36px}
+.plan-sheet:not(.annual-sheet) col.metric-col{width:44px}
+.plan-sheet:not(.annual-sheet) col.memo-col{width:100px}
+.plan-sheet:not(.annual-sheet) thead tr:nth-child(2) th:nth-child(-n+6),.plan-sheet:not(.annual-sheet) thead tr:nth-child(2) th:nth-child(n+8),.plan-sheet:not(.annual-sheet) tbody tr>:nth-child(n+3):nth-child(-n+8),.plan-sheet:not(.annual-sheet) tbody tr>:nth-child(n+10),.plan-sheet:not(.annual-sheet) tfoot tr>:nth-child(n+3):nth-child(-n+8),.plan-sheet:not(.annual-sheet) tfoot tr>:nth-child(n+10){width:44px;min-width:44px;max-width:44px}
+.plan-sheet:not(.annual-sheet) th.memo,.plan-sheet:not(.annual-sheet) td.memo{width:100px;min-width:100px;max-width:100px;white-space:normal;overflow:hidden;vertical-align:middle}
+.plan-sheet:not(.annual-sheet) .sheet-note,.plan-sheet:not(.annual-sheet) .sheet-schedule{max-width:none;overflow:hidden;white-space:normal;text-overflow:clip;display:-webkit-box;-webkit-box-orient:vertical;line-height:1.25}
+.plan-sheet:not(.annual-sheet) .sheet-note{-webkit-line-clamp:2}
+.plan-sheet:not(.annual-sheet) .sheet-schedule{-webkit-line-clamp:1;font-weight:700}
+@media(max-width:600px){
+.plan-sheet:not(.annual-sheet) col.date-col,.plan-sheet:not(.annual-sheet) col.weekday-col{width:22px}
+.plan-sheet:not(.annual-sheet) col.metric-col{width:32px}
+.plan-sheet:not(.annual-sheet) col.memo-col{width:68px}
+.plan-sheet:not(.annual-sheet) thead tr:nth-child(2) th:nth-child(-n+6),.plan-sheet:not(.annual-sheet) thead tr:nth-child(2) th:nth-child(n+8),.plan-sheet:not(.annual-sheet) tbody tr>:nth-child(n+3):nth-child(-n+8),.plan-sheet:not(.annual-sheet) tbody tr>:nth-child(n+10),.plan-sheet:not(.annual-sheet) tfoot tr>:nth-child(n+3):nth-child(-n+8),.plan-sheet:not(.annual-sheet) tfoot tr>:nth-child(n+10){width:32px;min-width:32px;max-width:32px}
+.plan-sheet:not(.annual-sheet) th.memo,.plan-sheet:not(.annual-sheet) td.memo{width:68px;min-width:68px;max-width:68px}
+.plan-sheet:not(.annual-sheet) .sheet-input{padding-left:0;padding-right:0;font-size:inherit}
+}
 </style>
 </head>
 <body>
